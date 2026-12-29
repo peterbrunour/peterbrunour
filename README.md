@@ -1,4 +1,4 @@
-# Hi, I’m Brunour 👋
+# Hi, I’m Bruno 👋
 
 Developer based in Uganda. I build software, connect systems and help people with technology proposals.
 
